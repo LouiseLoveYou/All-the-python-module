@@ -11,8 +11,8 @@ Designed as a progressive journey from basic syntax to object-oriented design, d
 | Module | Project Name | Core Concepts | Status |
 | ----- | ----- | ----- | ----- |
 | **Module 00** | *Growing Code* | Basic syntax, I/O, conditionals, loops, recursion, type annotations | ✅ Completed |
-| **Module 01** | *Garden Data / OOP Basics* | Classes, methods, encapsulation, object lifecycle | 🔄 In Progress |
-| **Module 02** | *Error Handling & Robustness* | Exceptions (`try`/`except`), custom errors, defensive programming | ⏳ Upcoming |
+| **Module 01** | *Garden Data / OOP Basics* | Classes, methods, encapsulation, object lifecycle | ✅ Completed |
+| **Module 02** | *Error Handling & Robustness* | Exceptions (`try`/`except`), custom errors, defensive programming | 🔄 In Progress |
 | **Module 03** | *Data Structures & Collections* | Lists, tuples, sets, dictionaries, comprehensions | ⏳ Upcoming |
 | **Module 04** | *File I/O & Streams* | Context managers (`with`), file parsing, serialization | ⏳ Upcoming |
 | **Module 05+** | *Advanced Python & Paradigms* | Decorators, generators, iterators, functional patterns | ⏳ Upcoming |
